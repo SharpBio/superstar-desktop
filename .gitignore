@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# runtime data (cookies, cache, logs, credentials)
+data/
+*.log
+cache.json
+cookies.txt
+未通过测验记录.md
+
+# local artifacts / test output
+artifacts/
+.probe-electron/
+dist/
+build/
+*.tmp
+.DS_Store
+Thumbs.db

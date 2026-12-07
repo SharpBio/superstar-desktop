@@ -1,0 +1,39 @@
+{
+  "name": "superstar-desktop",
+  "version": "2.0.0",
+  "productName": "SuperStar 学习助手",
+  "description": "SuperStar 学习助手 · Electron 桌面端",
+  "main": "electron/main.js",
+  "private": true,
+  "author": "SuperStar Desktop",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node scripts/launch.js",
+    "dev": "node scripts/launch.js --dev",
+    "backend": "python backend/server.py --port 8765 --token dev-token --data-dir ./data",
+    "check": "node scripts/check.js",
+    "test:engine": "python tests/test_engine.py",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "33.4.11"
+  },
+  "build": {
+    "appId": "com.superstar.desktop",
+    "productName": "SuperStar 学习助手",
+    "files": [
+      "electron/**",
+      "renderer/**",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "backend",
+        "to": "backend"
+      }
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
