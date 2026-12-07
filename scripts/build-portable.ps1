@@ -1,4 +1,4 @@
-# Build a portable Windows distribution of SuperStar Desktop.
+﻿# Build a portable Windows distribution of SuperStar Desktop.
 # Output:
 #   dist/SuperStar-学习助手-win32-x64/          (portable folder)
 #   dist/SuperStar-学习助手-win32-x64.zip       (portable zip)
@@ -98,7 +98,8 @@ start "" "%~dp0SuperStar.exe" --no-sandbox --disable-gpu
 Set-Content -Path (Join-Path $appDir "启动（兼容模式）.bat") -Value $compat -Encoding OEM
 
 Write-Host "== 5/5 压缩发布包 =="
-$zipPath = Join-Path $dist ($appName + ".zip")
+$pkgVersion = (Get-Content (Join-Path $root "package.json") -Raw | ConvertFrom-Json).version
+$zipPath = Join-Path $dist ("SuperStar-Desktop-win32-x64-v" + $pkgVersion + ".zip")
 if (Test-Path $zipPath) { Remove-Item -Force $zipPath }
 Compress-Archive -Path (Join-Path $appDir "*") -DestinationPath $zipPath -CompressionLevel Optimal
 
