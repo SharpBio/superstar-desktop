@@ -1,4 +1,4 @@
-# SuperStar 学习助手 · Electron 桌面端
+﻿# SuperStar 学习助手 · Electron 桌面端
 
 把 SuperStar 学习通自动化脚本，重构为一个拥有完整本地后端和现代桌面界面的 Electron 应用。
 
@@ -6,7 +6,7 @@
 
 ## 下载
 
-Windows 便携版：[Releases](https://github.com/SharpBio/superstar-desktop/releases) → `SuperStar-学习助手-win32-x64.zip`
+Windows 便携版：[Releases](https://github.com/SharpBio/superstar-desktop/releases) → `SuperStar-Desktop-win32-x64-v2.0.0.zip`
 
 解压后双击 `SuperStar.exe` 即可使用，**无需安装 Python**。受限/远程桌面环境请使用 `启动（兼容模式）.bat`。
 
@@ -292,7 +292,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\build-portable.ps1
 
 ```
 dist/SuperStar-学习助手-win32-x64/
-dist/SuperStar-学习助手-win32-x64.zip
+dist/SuperStar-Desktop-win32-x64-v2.0.0.zip
 ```
 
 说明：
